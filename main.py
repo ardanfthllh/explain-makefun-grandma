@@ -25,6 +25,9 @@ Verified locally 2026-12-04 in this session:
 MAKEFUN_OUTPUT_DIR=/tmp/out-explain-makefun-grandma python3 main.py
 wrote entry.txt with the 265-character explanation, inside the
 1-280 character gate.
+
+Gate check: entry is 265 chars, 1 line, inside the 1-280 char gate;
+verified locally 2026-12-04.
 """
 
 import os
